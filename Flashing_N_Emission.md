@@ -1,7 +1,10 @@
 ## 1.1. Flashing
+Flashing can remove gas molecules that were adsorbed on the surface of the gun tip.
 > * Go to TEM GUI and move your mouse cursor onto the “Emission” on TEM figure
+
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/e0819439-29ca-4104-a984-6f19f2d350c7)
 
+Window for Flashing and Emission Setting will appear when you hover your mouse cursor over the “Emission”. 
 > * Turn it off if necessary
 > * Click Flashing “High” for long emission off states and “Low” during day
 
@@ -9,3 +12,14 @@
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/4617da5b-0e26-4ded-945f-51cac63009b0)
 When you click the flashing button, the gun chip figure will blink in blue. It takes only few seconds
+
+## 1.2. Emission
+The emission current is set to 10 [µA] normally. 
+Too high emission current causes worse energy spread and decreases the resolution.
+Too low emission current (>7.5) courses on non-linear electron dose and should be avoided.
+Automatic SPA acquisition normally will take care of this issue and will stop and flash.
+* > Move your mouse cursor onto the “Emission” on TEM figure
+* > Click Auto Emission “On” as in the figure
+
+
+
