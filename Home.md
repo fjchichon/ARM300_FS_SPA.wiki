@@ -5,7 +5,7 @@
 ### Overview
 
 1.  [Flashing & Emission](Flashing_N_Emission.md)
-2.  Load sample
+2.  [Load sample](Sample_Loading.md)
 3.  Open DM and SerialEM
 4.  Take ATLAS
 5.  Align FOV FLAlign
