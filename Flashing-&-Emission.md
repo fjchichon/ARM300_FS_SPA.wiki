@@ -1,3 +1,11 @@
 ## 1.1. Flashing
 > * Go to TEM GUI and move your mouse cursor onto the “Emission” on TEM figure
-> * Click Flashing “High” in morning (start) and “Low” during day
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/e0819439-29ca-4104-a984-6f19f2d350c7)
+
+> * Turn it off if necessary
+> * Click Flashing “High” for long emission off states and “Low” during day
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/5269ce50-24ff-493f-8ba3-bc62c1f4cc20)
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/4617da5b-0e26-4ded-945f-51cac63009b0)
+When you click the flashing button, the gun chip figure will blink in blue. It takes only few seconds
