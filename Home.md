@@ -4,7 +4,7 @@
 
 ### Overview
 
-1.  Flashing & Emission [Flashing_N_Emission](Flashing_N_Emission.md)
+1.  [Flashing & Emission](Flashing_N_Emission.md)
 2.  Load sample
 3.  Open DM and SerialEM
 4.  Take ATLAS
