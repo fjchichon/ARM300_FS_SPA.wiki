@@ -4,8 +4,8 @@ and edited fjchichon (13/11/23)
 
 ## Overview
 
-1. [Flashing & Emission](Flashing_N_Emission.md)
-2.  [Load sample](Sample_Loading.md)
+1.  Flashing & Emission
+2.  Load sample
 3.  Open DM and SerialEM
 4.  Take ATLAS
 5.  Align FOV FLAlign
