@@ -196,6 +196,8 @@ Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atla
 * Click on `Add points` in the **navigator ** menu
 * Add Points by clicking on the full montage map
 * Click “Stop adding” when you finish adding points
+
+
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/118e8200-c3e3-4598-ad4e-60f4958a7b46)
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/6a6bf8da-1823-4ead-8552-ddd76e546267)
 
