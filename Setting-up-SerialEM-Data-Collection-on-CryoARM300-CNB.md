@@ -4,7 +4,7 @@ and edited fjchichon (13/11/23)
 
 ## Overview
 
-1.  Flashing & Emission
+1.  Start the session
 2.  Load sample
 3.  Open DM and SerialEM
 4.  Take ATLAS
@@ -22,7 +22,9 @@ and edited fjchichon (13/11/23)
 16.  Confirm beam center for all Low Dose Mode
 17.  Start Data Collection (Check Frames)
 
-## 1.1. Flashing
+
+## 1.  Start the session
+### 1.1. Flashing
 Flashing can remove gas molecules that were adsorbed on the surface of the gun tip.
 > * Go to TEM GUI and move your mouse cursor onto the “Emission” on TEM figure
 
@@ -37,7 +39,7 @@ The window for **_Flashing_ **and **_Emission_ **Setting will appear when you ho
 
 The flashing procedure is represented as a blue blinking tip. It takes only a few seconds
 
-## 1.2. Emission
+### 1.2. Emission
 The emission current is set to 10 [µA] normally. 
 Too high emission current causes worse energy spread and decreases the resolution.
 Too low emission current (>7.5) courses on non-linear electron dose and should be avoided.
@@ -49,6 +51,8 @@ Automatic SPA acquisition normally will take care of this issue and will stop an
 
 The figure shows the beam emitted by the tip in orange after the Emission process 
 
+### 1.3. It is convenient to Degauss the filter every session
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/280c73d8-9008-484d-8d83-9e9020de127d)
 
 ## 2.  Load sample on CryoARM
 > *  Open “CryoSPECPORTER” Window. In the menu line, CryoSPECPORTER, Load/Unload
@@ -71,4 +75,10 @@ POP-UP window with the sample list:
 Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle appeared also in the column
 
 
-     
+## 3.  Open DM and SerialEM
+### On K3 server:
+> * Locate Desktop ICON 
+ ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42)
+
+The software should be open. If not you will need to wait for K3 temperature stabilization at -20 ºC
+
