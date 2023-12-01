@@ -75,10 +75,11 @@ POP-UP window with the sample list:
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/a7786fcb-c48c-4fcf-83f4-4fb57c67892e)
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/edf66d98-d612-4875-b0d6-c69670b9819a)
 
-Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle appeared also in the column
+> [!NOTE] 
+> Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle appeared also in the column
 
 
-## 3.  Open DM and SerialEM On K3 server:
+## 3. Open DM and SerialEM On K3 server:
 
 ### 3.1. Locate Desktop DM ICON ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42) 
 
@@ -88,7 +89,7 @@ Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle 
 ### Check in Microscope chart (left bar):
 > [!TIP]
 > Move MAG in the microscope and DM shows real MAG
-> *Check K3 status and temperature
+> Check K3 status and temperature
 
 ### Check in TEM (right-up blue icon):
 > [!TIP]
@@ -110,25 +111,36 @@ Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle 
 > ToolBar should appear
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/21796bd4-acef-4ecb-aa29-8d41bdc17906)
-If not, check _scrips_ menu and activate _toolbar_.
+
+> [!NOTE] 
+> If not, check _scrips_ menu and activate _toolbar_.
 
 
 ## 4.  Take ATLAS
 When you reach this stage, you may choose either the ATLAS of a single grid or a BATCH-ATLAS if you prefer screening.
 Based on our experience, inserting and removing the grid from the column may result in a potential deviation of up to 10 microns. 
-> ### 4.1.  Single ATLAS
-> > * Put the screen down ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/32ad8f42-960c-4e11-a44a-6c4d14ab69ac)> [!TIP]  
+### 4.1.  Single ATLAS
+
+> [!TIP]  
 > Be sure you see the grid on FLUO-screen
 
-> > * Click on _**Take Atlas**_ Button and follow the instructions about where to save the files.
+* Click on `Take Atlas` and follow the instructions about where to save the files.
 
-> ### 4.2.  BATCH ATLAS
-> > * Put the screen down ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/32ad8f42-960c-4e11-a44a-6c4d14ab69ac)
-> > * Be sure you see the grid on FLUO-screen
-> > * Put the screen up. Double-click on the screen or use SerialEM button. 
-> > * Edit script number 2 on the _scripts _menu. 
+### 4.2.  BATCH ATLAS
+> [!TIP]  
+> Be sure you see the grid on FLUO-screen
+
+* Edit script number 2 on the _scripts _menu. 
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/16df4b3b-fb64-4e4c-ae05-898ce2b851fa)
 
-> > * modify script number 2 list and press OK. Grids ID to check must be separated by spaces and between parentheses 
-> > * Click on _**BATCH ATLAS**_ Button and follow the instructions about where to save the files.
+* modify script number 2 list and press OK. Grids ID to check must be separated by spaces and between parentheses.
+* Click on `BATCH ATLAS` and follow the instructions about where to save the files.
+
+> [!NOTE] 
+> It will generate a navigator file per grid selected, each in a different folder.
+> [!TIP]  
+> Save the navigator file is **Not necessary**.
+> Check that autosave is active.
+
+
