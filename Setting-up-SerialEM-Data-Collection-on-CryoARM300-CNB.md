@@ -80,34 +80,46 @@ Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle 
 
 ## 3.  Open DM and SerialEM On K3 server:
 
-### ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42) Locate Desktop DM ICON  
+### 3.1. Locate Desktop DM ICON ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42) 
 
-The software should be open. If not you will need to wait for K3 temperature stabilization at -20 ºC
+> [!WARNING]
+> The software should be open. If not you will need to wait for K3 temperature stabilization at -20 ºC
+
 ### Check in Microscope chart (left bar):
-> * Move MAG in the microscope and DM shows real MAG
-> * Check K3 status and temperature
-### Check in TEM (right-up blue icon):
-> * In counting not in linear mode
-> * Click on the black gear to see if CDS mode is active
+> [!TIP]
+> Move MAG in the microscope and DM shows real MAG
+> *Check K3 status and temperature
 
-### ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/44c7f410-c848-44ab-bced-28b23802782f) Locate SerialEM from the Desktop Shortcut OSAKA. Also on the Taskbar
-The software could be open from the last session.
-### Check the settings in SerialEM. Normally **_SerialEMsettings.txt_**
+### Check in TEM (right-up blue icon):
+> [!TIP]
+> In counting not in linear mode
+> Click on the black gear to see if CDS mode is active
+
+
+### 3.2. Locate SerialEM OSAKAfrom the Desktop Shortcut ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/44c7f410-c848-44ab-bced-28b23802782f)
+> [!TIP] 
+> Also on the Taskbar
+
+> [!NOTE] 
+> The software could be open from the last session.
+
+### 3.2.1. Check the settings in SerialEM. Normally **_SerialEMsettings.txt_**
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/1df3aefe-b735-41b5-ab37-00b38ea54be7)
 
-ToolBar should appear
+> [!NOTE] 
+> ToolBar should appear
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/21796bd4-acef-4ecb-aa29-8d41bdc17906)
 If not, check _scrips_ menu and activate _toolbar_.
 
 
-##4.  Take ATLAS
+## 4.  Take ATLAS
 When you reach this stage, you may choose either the ATLAS of a single grid or a BATCH-ATLAS if you prefer screening.
 Based on our experience, inserting and removing the grid from the column may result in a potential deviation of up to 10 microns. 
 > ### 4.1.  Single ATLAS
-> > * Put the screen down ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/32ad8f42-960c-4e11-a44a-6c4d14ab69ac)
-> > * Be sure you see the grid on FLUO-screen
-> > * Put the screen up. Double-click on the screen or use SerialEM button. 
+> > * Put the screen down ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/32ad8f42-960c-4e11-a44a-6c4d14ab69ac)> [!TIP]  
+> Be sure you see the grid on FLUO-screen
+
 > > * Click on _**Take Atlas**_ Button and follow the instructions about where to save the files.
 
 > ### 4.2.  BATCH ATLAS
