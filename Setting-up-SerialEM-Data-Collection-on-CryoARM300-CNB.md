@@ -65,6 +65,10 @@ POP-UP window with the sample list:
 > * Click on Load to introduce it on the Stage. If a grid is on the stage, it will automatically move it to the storage
 > * Withdraw to Magazine will prepare the sample to be ejected. A magazine must be inside
 
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/a7786fcb-c48c-4fcf-83f4-4fb57c67892e)
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/edf66d98-d612-4875-b0d6-c69670b9819a)
+
+Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle appeared also in the column
 
 
      
