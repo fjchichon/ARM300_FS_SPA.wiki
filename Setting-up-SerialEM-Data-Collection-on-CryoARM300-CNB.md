@@ -55,6 +55,8 @@ The figure shows the beam emitted by the tip in orange after the Emission proces
 ### 1.3. It is convenient to Degauss the filter every session
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/280c73d8-9008-484d-8d83-9e9020de127d)
 
+### 1.4. Create the Session on GALIEO System LIMS
+
 ## 2.  Load sample on CryoARM
 > *  Open “CryoSPECPORTER” Window. In the menu line, CryoSPECPORTER, Load/Unload
 
@@ -77,7 +79,8 @@ Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle 
 
 
 ## 3.  Open DM and SerialEM On K3 server:
-### ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42) Locate Desktop ICON  
+
+### ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42) Locate Desktop DM ICON  
 
 The software should be open. If not you will need to wait for K3 temperature stabilization at -20 ºC
 ### Check in Microscope chart (left bar):
@@ -87,4 +90,33 @@ The software should be open. If not you will need to wait for K3 temperature sta
 > * In counting not in linear mode
 > * Click on the black gear to see if CDS mode is active
 
-### Open SerialEM from the Desktop ShortCut
+### ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/44c7f410-c848-44ab-bced-28b23802782f) Locate SerialEM from the Desktop Shortcut OSAKA. Also on the Taskbar
+The software could be open from the last session.
+### Check the settings in SerialEM. Normally **_SerialEMsettings.txt_**
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/1df3aefe-b735-41b5-ab37-00b38ea54be7)
+
+ToolBar should appear
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/21796bd4-acef-4ecb-aa29-8d41bdc17906)
+If not, check _scrips_ menu and activate _toolbar_.
+
+
+##4.  Take ATLAS
+When you reach this stage, you may choose either the ATLAS of a single grid or a BATCH-ATLAS if you prefer screening.
+Based on our experience, inserting and removing the grid from the column may result in a potential deviation of up to 10 microns. 
+> ### 4.1.  Single ATLAS
+> > * Put the screen down ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/32ad8f42-960c-4e11-a44a-6c4d14ab69ac)
+> > * Be sure you see the grid on FLUO-screen
+> > * Put the screen up. Double-click on the screen or use SerialEM button. 
+> > * Click on _**Take Atlas**_ Button and follow the instructions about where to save the files.
+
+> ### 4.2.  BATCH ATLAS
+> > * Put the screen down ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/32ad8f42-960c-4e11-a44a-6c4d14ab69ac)
+> > * Be sure you see the grid on FLUO-screen
+> > * Put the screen up. Double-click on the screen or use SerialEM button. 
+> > * Edit script number 2 on the _scripts _menu. 
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/16df4b3b-fb64-4e4c-ae05-898ce2b851fa)
+
+> > * modify script number 2 list and press OK. Grids ID to check must be separated by spaces and between parentheses 
+> > * Click on _**BATCH ATLAS**_ Button and follow the instructions about where to save the files.
