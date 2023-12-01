@@ -1,5 +1,5 @@
-# Setting up SerialEM Data Collection on CryoARM300 CNB
-### Emanuel K./ Fumiaki M.(05/31/2022) and edited fjchichon (13/11/23)
+Setting up SerialEM Data Collection on CryoARM300 CNB
+Emanuel K./ Fumiaki M.(05/31/2022) and edited fjchichon (13/11/23)
 ***
 
 ## Overview
