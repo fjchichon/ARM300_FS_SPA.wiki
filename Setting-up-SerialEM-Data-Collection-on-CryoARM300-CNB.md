@@ -201,4 +201,30 @@ Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atla
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/118e8200-c3e3-4598-ad4e-60f4958a7b46)
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/6a6bf8da-1823-4ead-8552-ddd76e546267)
 
+> [!TIPS] 
+> Check “Collapse groups” for grouping the selected points. 
+
+* Select square points group or square point 
+* Check “Acquire”.
+> [!NOTE] 
+> All points will be marked with an **A**
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/0b27a9b2-c444-419f-9f60-6a60c78af0fd)
+
+* Click “Acquire at items” (Navigator > Acquire at Items…)
+* Select `Mapping`
+* in _run primary script_ select TakeSquares
+* Run
+> [!NOTE] 
+> New map items of squares are added in the Navigator window.
+> Square areas are drawn on the full montage map with blue color.
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/70ebdeb2-0b8c-4ae6-89a9-8a03b900f103)
+
+> [!NOTE] 
+> New maps also appeared in the Navigator window
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/e8fe5ff6-071f-4f14-a9ab-b21214a95529)
+
+
 
