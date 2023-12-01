@@ -48,6 +48,7 @@ Automatic SPA acquisition normally will take care of this issue and will stop an
 > * Click Auto Emission “On” as in the figure above.
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/36468621-3f14-4ef6-9a9c-80ffaaae0a2e)
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/03ed0315-7dbb-4f38-91cc-bfec37d639c6)
 
 The figure shows the beam emitted by the tip in orange after the Emission process 
 
@@ -86,4 +87,4 @@ The software should be open. If not you will need to wait for K3 temperature sta
 > * In counting not in linear mode
 > * Click on the black gear to see if CDS mode is active
 
-
+### Open SerialEM from the Desktop ShortCut
