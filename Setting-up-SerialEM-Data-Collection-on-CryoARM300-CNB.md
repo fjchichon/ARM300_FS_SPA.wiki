@@ -143,4 +143,36 @@ Based on our experience, inserting and removing the grid from the column may res
 > Save the navigator file is **Not necessary**.
 > Check that autosave is active.
 
+## 5.  Align FOV FLAlign 1
+Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atlas
+> [!NOTE] 
+> Set up View or Preview in continuous mode. You will need to manually calibrate the Lense 
+> The objective of this step is to redefine the steps by saving new lens values for each MAG-SET.
 
+* On the Atlas select and go to an easily recognizable area from all magnifications. 
+* To navigate from High to Lower Magnifications you must use Scripts in the toolbar ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/ef29c1a5-7d18-4f96-9756-f5d21088c973)
+
+* Click on `CallRecordMode`
+> [!NOTE] 
+> The activation of this script will automatically activate LowDoseMode. 
+> Set Exposure 
+
+* Center the feature on the red cross in SerialEM display using _preview_
+* Open script _SaveRecordMode_ (44) and `Run` 
+> [!NOTE] 
+> Next time `CallRecordMode` will call it will use this lens's values.
+
+* Stop _preview_ to avoid camera issues
+* Run `CallSquareMag`
+* In the camera menu click `Preview`
+* Center the feature again
+* Open script _SaveSquareMode_ (45) and `Run` 
+> [!NOTE] 
+> Next time `CallSquareMode` is used it will use this lens's values.
+* Stop _preview_ to avoid camera issues
+* Run `CallAtlasMag`
+* In the camera menu click `Preview`
+* Center the feature again
+* Open script _SaveAtlasMode_ (45) and `Run` 
+> [!NOTE] 
+> Next time `CallAtlasMode` is used it will use this lens's values.
