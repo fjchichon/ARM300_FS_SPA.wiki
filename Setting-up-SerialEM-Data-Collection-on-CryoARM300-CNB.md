@@ -75,10 +75,15 @@ POP-UP window with the sample list:
 Once a grid is loaded. It appeared on the _Stage _table and an orange rectangle appeared also in the column
 
 
-## 3.  Open DM and SerialEM
-### On K3 server:
-> * Locate Desktop ICON 
- ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42)
+## 3.  Open DM and SerialEM On K3 server:
+### ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42) Locate Desktop ICON  
 
 The software should be open. If not you will need to wait for K3 temperature stabilization at -20 ºC
+### Check in Microscope chart (left bar):
+> * Move MAG in the microscope and DM shows real MAG
+> * Check K3 status and temperature
+### Check in TEM (right-up blue icon):
+> * In counting not in linear mode
+> * Click on the black gear to see if CDS mode is active
+
 
