@@ -150,7 +150,9 @@ Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atla
 > The objective of this step is to redefine the steps by saving new lens values for each MAG-SET.
 
 * On the Atlas select and go to an easily recognizable area from all magnifications. 
-* To navigate from High to Lower Magnifications you must use Scripts in the toolbar ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/ef29c1a5-7d18-4f96-9756-f5d21088c973)
+* To navigate from High to Lower Magnifications you must use Scripts in the toolbar
+
+ ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/ef29c1a5-7d18-4f96-9756-f5d21088c973)
 
 * Click on `CallRecordMode`
 > [!NOTE] 
@@ -165,14 +167,36 @@ Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atla
 * Stop _preview_ to avoid camera issues
 * Run `CallSquareMag`
 * In the camera menu click `Preview`
-* Center the feature again
+* Center the feature again **using Knobs** from JEOL TEMCenter
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/5eba3220-4703-48a1-8ccb-6b5e6b6713b7)
+
+
 * Open script _SaveSquareMode_ (45) and `Run` 
 > [!NOTE] 
-> Next time `CallSquareMode` is used it will use this lens's values.
+> Next time `CallSquareMode` will use this lens's values.
+
 * Stop _preview_ to avoid camera issues
 * Run `CallAtlasMag`
 * In the camera menu click `Preview`
-* Center the feature again
-* Open script _SaveAtlasMode_ (45) and `Run` 
+* Center the feature again **using Knobs** from JEOL TEMCenter.
+> [!WARNING] 
+> ONLY FLAlign 1 UPPER knobs
+* Open script _SaveAtlasMode_ (46) and `Run` 
 > [!NOTE] 
-> Next time `CallAtlasMode` is used it will use this lens's values.
+> Next time `CallAtlasMode` will use this lens's values.
+
+* Stop _preview_ to avoid camera issues
+* Deactivate _Asign to knobs_ to prevent accidental misalignment 
+
+## 6. Take squares 
+### for data collection and Low Dose Mode Standard
+
+### 6.1 Add points on full montage
+* Click on `Add points` in the **navigator ** menu
+* Add Points by clicking on the full montage map
+* Click “Stop adding” when you finish adding points
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/118e8200-c3e3-4598-ad4e-60f4958a7b46)
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/6a6bf8da-1823-4ead-8552-ddd76e546267)
+
+
