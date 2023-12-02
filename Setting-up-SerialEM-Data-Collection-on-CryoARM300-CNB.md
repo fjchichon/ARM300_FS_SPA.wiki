@@ -81,7 +81,7 @@ POP-UP window with the sample list:
 
 ## 3. Open DM and SerialEM On K3 server:
 
-### 3.1. Locate Desktop DM ICON ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42) 
+### 3.1. Open Digital Micrograph ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/2f0aa752-02ca-489e-bb0f-cd4008708b42) 
 
 > [!WARNING]
 > The software should be open. If not you will need to wait for K3 temperature stabilization at -20 ºC
@@ -97,15 +97,17 @@ Check in TEM (right-up blue icon):
 > Click on the black gear to see if CDS mode is active
 
 
-### 3.2. Locate SerialEM OSAKAfrom the Desktop Shortcut ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/44c7f410-c848-44ab-bced-28b23802782f)
+### 3.2. Open SerialEM with OSAKA framework ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/44c7f410-c848-44ab-bced-28b23802782f)
 > [!TIP] 
 > Also on the Taskbar
 
 > [!NOTE] 
 > The software could be open from the last session.
 
-### 3.3. Check the settings in SerialEM. Normally **_SerialEMsettings.txt_**
+### 3.3. Select SerialEM settings 
+
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/1df3aefe-b735-41b5-ab37-00b38ea54be7)
+It should be set to **_SerialEMsettings.txt_**
 
 > [!NOTE] 
 > ToolBar should appear
