@@ -251,11 +251,11 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/6e8eab95-ece6-4ce6-9b90-38292a98ab2f)
 
-* Put a _Marker _(Green cross)” by clicking on the recognizable object in the full montage map
+* Put a _Marker_ (Green cross) by clicking on the recognizable object in the full montage map
 * On the _Navigator_ menu select _Shift to marker_
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/5dd34d17-04d6-4dce-ba13-0c2c877ae47b)
 
 * Save the alignment to be used and shift all point on 250X maps to 8000X 
 
-
+## 7.  Align Low Dose Mode (Beam centering and coma at Record mode)
