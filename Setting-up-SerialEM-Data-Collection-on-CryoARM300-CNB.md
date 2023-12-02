@@ -86,12 +86,12 @@ POP-UP window with the sample list:
 > [!WARNING]
 > The software should be open. If not you will need to wait for K3 temperature stabilization at -20 ºC
 
-### Check in Microscope chart (left bar):
+Check-in Microscope chart (left bar):
 > [!TIP]
 > Move MAG in the microscope and DM shows real MAG
 > Check K3 status and temperature
 
-### Check in TEM (right-up blue icon):
+Check in TEM (right-up blue icon):
 > [!TIP]
 > In counting not in linear mode
 > Click on the black gear to see if CDS mode is active
@@ -104,7 +104,7 @@ POP-UP window with the sample list:
 > [!NOTE] 
 > The software could be open from the last session.
 
-### 3.2.1. Check the settings in SerialEM. Normally **_SerialEMsettings.txt_**
+### 3.3. Check the settings in SerialEM. Normally **_SerialEMsettings.txt_**
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/1df3aefe-b735-41b5-ab37-00b38ea54be7)
 
 > [!NOTE] 
@@ -188,6 +188,7 @@ Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atla
 
 * Stop _preview_ to avoid camera issues
 * Deactivate _Asign to knobs_ to prevent accidental misalignment 
+* Deactivate Continous mode from Camera Setup
 
 ## 6. Take squares 
 ### for data collection and Low Dose Mode Standard
@@ -226,5 +227,32 @@ Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atla
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/e8fe5ff6-071f-4f14-a9ab-b21214a95529)
 
+## 7. Align FOV of square and View mode Mags
+The outcome of this step is to align into SerialEM the shift from SquareMaps and View (LM 250X and MAG 8000X)
+
+* From a square map, select a recognizable item with a marker.
+* `Add At Marker` on Navigator window.
+> [!NOTE] 
+> A new orange point will appear on Navigator Window.
+* `Go to XY` to move the stage.
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/4f810d64-c3f0-4e8b-92f9-b20179d35bd7)
+
+* `CallRecordMode` on Toolbar.
+> [!TIP] 
+> If you are not sure about the alignment: 
+> - `View` on LowDose Window 
+> - Down the screen and see if the feature is visible. 
+> - Center it if necessary with the stage.
+* Take a View image
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/6e8eab95-ece6-4ce6-9b90-38292a98ab2f)
+
+* Put a _Marker _(Green cross)” by clicking on the recognizable object in the full montage map
+* On the _Navigator_ menu select _Shift to marker_
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/5dd34d17-04d6-4dce-ba13-0c2c877ae47b)
+
+* Save the alignment to be used and shift all point on 250X maps to 8000X 
 
 
