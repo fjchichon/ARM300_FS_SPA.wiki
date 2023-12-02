@@ -107,6 +107,7 @@ Check in TEM (right-up blue icon):
 ### 3.3. Select SerialEM settings 
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/1df3aefe-b735-41b5-ab37-00b38ea54be7)
+
 It should be set to **_SerialEMsettings.txt_**
 
 > [!NOTE] 
