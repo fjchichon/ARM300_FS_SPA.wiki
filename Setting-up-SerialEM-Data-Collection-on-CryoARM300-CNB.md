@@ -237,10 +237,10 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 * `Add At Marker` on Navigator window.
 > [!NOTE] 
 > A new orange point will appear on Navigator Window.
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/32b623f8-af5e-4837-a075-facb3564e708)
+
 * `Go to XY` to move the stage.
-
-![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/4f810d64-c3f0-4e8b-92f9-b20179d35bd7)
-
 * `CallRecordMode` on Toolbar.
 > [!TIP] 
 > If you are not sure about the alignment: 
@@ -254,8 +254,43 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 * Put a _Marker_ (Green cross) by clicking on the recognizable object in the full montage map
 * On the _Navigator_ menu select _Shift to marker_
 
-![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/5dd34d17-04d6-4dce-ba13-0c2c877ae47b)
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/40d5f6d6-8945-46c2-8607-c563ea0a701b)
 
-* Save the alignment to be used and shift all point on 250X maps to 8000X 
+* Save the alignment to be used and shift all points on 250X maps to 8000X 
 
 ## 7.  Align Low Dose Mode (Beam centering and coma at Record mode)
+* On the sacrificial area, On _StandardFocus_,  activate `Z_byV` for Eucentricity.
+> [!TIP] 
+> `CycleLD` to eliminate hysteresis If necessary 
+* In Record Mode (Use `CallRecordMode` to reach this magnification) .
+* Insert fluorescent screen and Center Beam.
+* Center Filter selecting the conditions you want 10 to 20 eV.
+* Select C1 or C2 aperture according to the needs. and Center it.
+* Save conditions activation _Continous Update_
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/70d5ddf0-8af0-4f6d-9abf-979c40b6c0e1)
+
+* Go to `View` and correct if necessary the beam by clicking first.
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/5513eaaf-07ee-433e-96c1-4df49ad1f872)
+
+* Go to `Focus` and repeat the process.
+* Go Back to `Record` and run `CorrectCommaAndAstigmatism` from the Framework Toolbar.
+* Use `SaveRecordMode` script to keep conditions.
+* Cycle 7 to 8
+* Align View to Record.
+    - Center with the stage a feature you can recognize in _ViewMode_. 
+    - Take a Record Image
+    - Take a View Image
+    - Center the View image to the Record one 
+    - Click on `Set` on LowDose menu to apply the shift 
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/3d711975-a200-4cdc-88bf-93c7a83648aa)
+
+> [!TIP] 
+> To center the image, you can use both "right-click and drag" or just our a marker and click `to Marker` in Yellow Image Alignment & Focus
+
+> ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/cf4aa16c-df68-42e8-bf57-44a848cbca14)
+
+   
+
+
+
