@@ -258,7 +258,7 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 
 * Save the alignment to be used and shift all points on 250X maps to 8000X 
 
-## 7.  Align Low Dose Mode (Beam centering and coma at Record mode)
+## 8.  Align Low Dose Mode (Beam centering and coma at Record mode)
 * On the sacrificial area, On _StandardFocus_,  activate `Z_byV` for Eucentricity.
 > [!TIP] 
 > `CycleLD` to eliminate hysteresis If necessary 
@@ -290,6 +290,7 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 
 > ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/cf4aa16c-df68-42e8-bf57-44a848cbca14)
 
+## 9.  ScreeningSquares
    
 
 
