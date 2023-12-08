@@ -52,7 +52,9 @@ Automatic SPA acquisition normally will take care of this issue and will stop an
 
 The figure shows the beam emitted by the tip in orange after the Emission process 
 
-### 1.3. It is convenient to Degauss the filter every session
+> [!WARNING] 
+> It is convenient to Degauss the filter every session
+
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/280c73d8-9008-484d-8d83-9e9020de127d)
 
 ### 1.4. Create the Session on GALIEO System LIMS
@@ -291,7 +293,9 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 > ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/cf4aa16c-df68-42e8-bf57-44a848cbca14)
 
 ## 9.  ScreeningSquares
-   
+   If needed, you could check the thickmess of selected squares by using _acquire at items_ and the screning scrpt in `mapping` mode
 
+## 10.  Find vectors for multi-hole acquisition
 
+At the end of the Squares acquisition, the scripts will automaticly acquire some images to determin rougth vectors. It would be necessary to refine for a precise positioning. SerialEM tools for multishot coud be used autonomously as scrips will use _acquire multishot_ argument.
 
