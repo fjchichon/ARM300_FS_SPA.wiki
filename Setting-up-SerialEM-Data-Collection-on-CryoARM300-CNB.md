@@ -198,7 +198,7 @@ Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atla
 * Deactivate Continous mode from Camera Setup
 
 ## 6. Take squares 
-### for data collection and Low Dose Mode Standard
+For data collection and Low Dose Mode Standard
 
 ### 6.1 Add points on full montage
 * Click on `Add points` in the **navigator ** menu
@@ -295,9 +295,26 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 > ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/cf4aa16c-df68-42e8-bf57-44a848cbca14)
 
 ## 9.  ScreeningSquares
-   If needed, you could check the thickmess of selected squares by using _acquire at items_ and the screning scrpt in `mapping` mode
+   If needed, you could check the thickness of selected squares by using _acquire at items_ and the screening script in `mapping` mode
 
 ## 10.  Find vectors for multi-hole acquisition
 
-At the end of the Squares acquisition, the scripts will automaticly acquire some images to determin rougth vectors. It would be necessary to refine for a precise positioning. SerialEM tools for multishot coud be used autonomously as scrips will use _acquire multishot_ argument.
+At the end of the Squares acquisition, the scripts will automatically acquire some images to determine rough vectors. It would be necessary to refine for a precise positioning. SerialEM tools for multishot could be used autonomously as scrips will use _acquire multishot_ argument.
 
+### 10.1  Native SerialEM
+* In view mode center a hole with the stage in the sacrificial area
+* Select _New_Montage_ in the SerialEM menu. Select View mode to take the 7X9 mosaic.
+* Click on `Start` in the mosaic brown menu.
+* Open the Multishot menu in the Navigator taskbar.
+* Select 1 shot per hole for the moment and the appropriate grid. 3X3 in R2/2, 5X5 in R 1.2/1.3 and 7X7 in 0.6 grids.
+* Put a point on the four corners of the matrix (center of the corner holes) clockwise. the first should be the left-upper hole.
+* Go to _Record _mode and center with the stage the hole on the flu-screen (Draw a circle if needed).
+* Dragging in the SerialEM mosaic image to move the first point (hole) to the center (red cross)
+* Refine the dragging by centering the hole on the flu-screen. When finished press `Save Image Shift`.
+* Repeat the procedure Clockwise until the 4 point.
+After this procedure is necessary to test the matrix. To that end: 
+* move the stage to the northern border of the hole.  
+* Go to _5 1-line script_ menu and run _multipleshot _command
+All the shots should then point to the northern border of the holes. 
+
+If all multiple-hole matrix was calibrated, multiple shots per hole would be operative. Following the Beam diameter and hole size try to maximize the number of shots. 
