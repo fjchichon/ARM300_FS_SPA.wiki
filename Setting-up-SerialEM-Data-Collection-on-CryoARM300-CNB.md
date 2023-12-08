@@ -24,6 +24,10 @@ and edited fjchichon (13/11/23)
 
 
 ## 1.  Start the session
+
+> [!WARNING] 
+> Do not forget to create the session on Galileo LIMS
+
 ### 1.1. Flashing
 Flashing can remove gas molecules that were adsorbed on the surface of the gun tip.
 > * Go to TEM GUI and move your mouse cursor onto the “Emission” on TEM figure
@@ -56,8 +60,6 @@ The figure shows the beam emitted by the tip in orange after the Emission proces
 > It is convenient to Degauss the filter every session
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/280c73d8-9008-484d-8d83-9e9020de127d)
-
-### 1.4. Create the Session on GALIEO System LIMS
 
 ## 2.  Load sample on CryoARM
 > *  Open “CryoSPECPORTER” Window. In the menu line, CryoSPECPORTER, Load/Unload
