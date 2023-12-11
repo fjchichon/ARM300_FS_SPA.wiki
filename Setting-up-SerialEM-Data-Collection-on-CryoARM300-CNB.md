@@ -3,7 +3,7 @@ and edited fjchichon (13/11/23)
 ***
 
 ## Overview <a id="START"></a>  
-<a id="START"></a>  
+ 
 1.  Start the session
 2.  Load sample
 3.  Open DM and SerialEM
