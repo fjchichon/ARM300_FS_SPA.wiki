@@ -61,7 +61,8 @@ The figure shows the beam emitted by the tip in orange after the Emission proces
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/280c73d8-9008-484d-8d83-9e9020de127d)
 
-[Go to the top](## Overview)
+[Go to the top](##Overview)
+
 ## 2.  Load sample on CryoARM
 > *  Open “CryoSPECPORTER” Window. In the menu line, CryoSPECPORTER, Load/Unload
 
