@@ -2,8 +2,8 @@ Created by Emanuel K./ Fumiaki M.(05/31/2022)
 and edited fjchichon (13/11/23)
 ***
 
-## Overview
-
+## Overview 
+<a id="START"></a>  
 1.  Start the session
 2.  Load sample
 3.  Open DM and SerialEM
@@ -61,7 +61,7 @@ The figure shows the beam emitted by the tip in orange after the Emission proces
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/280c73d8-9008-484d-8d83-9e9020de127d)
 
-[Go to the top](##Overview)
+[Go to the top](#START)
 
 ## 2.  Load sample on CryoARM
 > *  Open “CryoSPECPORTER” Window. In the menu line, CryoSPECPORTER, Load/Unload
