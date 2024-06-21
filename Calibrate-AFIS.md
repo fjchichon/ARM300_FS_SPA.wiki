@@ -1,15 +1,26 @@
 # Basic SerialEM calibration for AFIS
-1. ### Intruduce a quantifoil grid
+1. ### Introduce a Quantifoil grid
 > [!TIP]
 > Better if it has a carbon foil over the holes and is clean
 
 2. ### Wait for the machine to be stable
-* emission
-* degausss
-* center beam
-* center apperture
-* correct Z ZbyV
+* Emission
+* `Degauss`
+* Center beam
+* Center aperture
+* Correct Z `ZbyV`
 
-3. ### Correct the comma: 
+3. ### Correct the comma by clicking `AlignCommaAndStig` button
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/00b05a88-dde1-45e7-bed1-67119394b7f3)
 
-![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/95c575f7-3bff-4f17-90e4-3db671ae4e85)
+4. ### Go to `Navigator`, `Montaging & Grids`, and  `Set Multishot Parameters`...
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/6982717b-7281-4c88-a91e-56377b9e698d)
+
+5. ### Click on `Calibrate Coma vs IS
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/49ee4f77-abef-40e2-8f86-89069a0192fc)
+
+6. ### A new menu will appear 
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/a152db9e-a297-497c-8c35-2f6031262fe8)
+
+> [!NOTE]
+> If you create a 7 to 9 mosaic you will be able to see a circle and 4 squares where the calibration will take place 
