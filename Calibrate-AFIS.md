@@ -23,4 +23,8 @@
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/a152db9e-a297-497c-8c35-2f6031262fe8)
 
 > [!NOTE]
-> If you create a 7 to 9 mosaic you will be able to see a circle and 4 squares where the calibration will take place 
+> If you create a 7 to 9 mosaic you will see a circle and 4 squares where the calibration will take place. It is crucial if you do not have a continuous carbon foil  
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/41482b1b-4111-4f7c-866b-48c99d06706b)
+
+> [!TIP]
+> If you cr
