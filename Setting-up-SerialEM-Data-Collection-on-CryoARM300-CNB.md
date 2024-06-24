@@ -1,5 +1,5 @@
 Created by Emanuel K./ Fumiaki M.(05/31/2022)
-and edited fjchichon (13/11/23)
+and edited by fjchichon since (13/11/23) to (24/06/24)
 ***
 
 ## Overview <a id="START"></a>  
@@ -65,9 +65,10 @@ The figure shows the beam emitted by the tip in orange after the Emission proces
 
 ## 2.  [Load sample on CryoARM](https://github.com/fjchichon/ARM300_FS_SPA/wiki/Start-session-&-Loading-samples)
 > *  Open “CryoSPECPORTER” Window. In the menu line, CryoSPECPORTER, Load/Unload
-
+[Go to the top](#START)
 ## 3. [Open DM and SerialEM On K3 server:](https://github.com/fjchichon/ARM300_FS_SPA/wiki/Start-session-&-Loading-samples)
 
+[Go to the top](#START)
 ## 4.  Take ATLAS
 When you reach this stage, you may choose either the ATLAS of a single grid or a BATCH-ATLAS if you prefer screening.
 Based on our experience, inserting and removing the grid from the column may result in a potential deviation of up to 10 microns. 
@@ -95,6 +96,7 @@ Based on our experience, inserting and removing the grid from the column may res
 > Save the navigator file is **Not necessary**.
 > Check that autosave is active.
 
+[Go to the top](#START)
 ## 5.  Align FOV FLAlign 1
 Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atlas
 > [!NOTE] 
@@ -142,6 +144,7 @@ Every session/day it would be great to align FLAlign 1 from Exposure-Square-Atla
 * Deactivate _Asign to knobs_ to prevent accidental misalignment 
 * Deactivate Continous mode from Camera Setup
 
+[Go to the top](#START)
 ## 6. Take squares 
 For data collection and Low Dose Mode Standard
 
@@ -179,6 +182,7 @@ For data collection and Low Dose Mode Standard
 
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/e8fe5ff6-071f-4f14-a9ab-b21214a95529)
 
+[Go to the top](#START)
 ## 7. Align FOV of square and View mode Mags
 The outcome of this step is to align into SerialEM the shift from SquareMaps and View (LM 250X and MAG 8000X)
 
@@ -206,6 +210,7 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/40d5f6d6-8945-46c2-8607-c563ea0a701b)
 
 * Save the alignment to be used and shift all points on 250X maps to 8000X 
+[Go to the top](#START)
 
 ## 8.  Align Low Dose Mode (Beam centering and coma at Record mode)
 * On the sacrificial area, On _StandardFocus_,  activate `Z_byV` for Eucentricity.
@@ -238,10 +243,11 @@ The outcome of this step is to align into SerialEM the shift from SquareMaps and
 > To center the image, you can use both "right-click and drag" or just our a marker and click `to Marker` in Yellow Image Alignment & Focus
 
 > ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/cf4aa16c-df68-42e8-bf57-44a848cbca14)
+[Go to the top](#START)
 
 ## 9.  ScreeningSquares
    If needed, you could check the thickness of selected squares by using _acquire at items_ and the screening script in `mapping` mode
-
+[Go to the top](#START)
 ## 10.  Find vectors for multi-hole acquisition
 
 At the end of the Squares acquisition, the scripts will automatically acquire some images to determine rough vectors. It would be necessary to refine for a precise positioning. SerialEM tools for multishot could be used autonomously as scrips will use _acquire multishot_ argument.
@@ -263,3 +269,4 @@ After this procedure is necessary to test the matrix. To that end:
 All the shots should then point to the northern border of the holes. 
 
 If all multiple-hole matrix was calibrated, multiple shots per hole would be operative. Following the Beam diameter and hole size try to maximize the number of shots. 
+[Go to the top](#START)
