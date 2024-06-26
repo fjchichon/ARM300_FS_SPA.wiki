@@ -258,10 +258,10 @@ At the end of the Squares acquisition, the scripts will automatically acquire so
 * Click on `Start` in the mosaic brown menu.
 * Open the Multishot menu in the Navigator taskbar.
 * Select 1 shot per hole for the moment and the appropriate grid. 3X3 in R2/2, 5X5 in R 1.2/1.3 and 7X7 in 0.6 grids.
-* Put a point on the four corners of the matrix (center of the corner holes) clockwise. the first should be the left-upper hole.
+* Put a point clockwise on the four corners of the matrix (center of the corner holes). the first should be the left-upper hole.
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/93797094-536a-4f25-ab99-9b73d24a89bd)
 > [!WARNING] 
-> Be sure you select the correct matrix in the menu
+> Be sure you select the correct matrix in the menu as pointed out above.
 
 * Go to _Record _mode and center with the stage the hole on the flu-screen (Draw a circle if needed).
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/d98e3172-44b0-4df9-a336-f09cae33879a)
@@ -273,6 +273,8 @@ At the end of the Squares acquisition, the scripts will automatically acquire so
 
 * Refine the dragging by centering the hole on the flu-screen. When finished press `Save Image Shift`.
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/9038027e-1a6a-4fdc-8872-16aeebb83b84)
+> [!TIP] 
+> Zoom would help to be more precise centering the hole on the Flu Screen.
 
 * Repeat the procedure Clockwise until the 4 point
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/5e987d56-be42-422a-8547-d84949852c09)
@@ -287,3 +289,10 @@ If all multiple-hole matrix was calibrated, multiple shots per hole would be ope
 ![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/657fd0c6-2d9e-4f65-ab4d-189589f51e43)
 
 [Go to the top](#START)
+
+## 11.  Prepare acquisition
+
+### 11.1 Test-Shot
+### 11.2 Go for the Right place to save the movies
+### 11.3 Put the Focus and Trial on the right place 
+
