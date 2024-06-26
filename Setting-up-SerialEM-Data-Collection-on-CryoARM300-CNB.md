@@ -259,14 +259,31 @@ At the end of the Squares acquisition, the scripts will automatically acquire so
 * Open the Multishot menu in the Navigator taskbar.
 * Select 1 shot per hole for the moment and the appropriate grid. 3X3 in R2/2, 5X5 in R 1.2/1.3 and 7X7 in 0.6 grids.
 * Put a point on the four corners of the matrix (center of the corner holes) clockwise. the first should be the left-upper hole.
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/93797094-536a-4f25-ab99-9b73d24a89bd)
+> [!WARNING] 
+> Be sure you select the correct matrix in the menu
+
 * Go to _Record _mode and center with the stage the hole on the flu-screen (Draw a circle if needed).
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/d98e3172-44b0-4df9-a336-f09cae33879a)
+
+* Click in For Cornesrs of Regular Pattern
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/84c50dd1-6b72-40e4-8ad7-f4ba89bd1f4d)
+
 * Dragging in the SerialEM mosaic image to move the first point (hole) to the center (red cross)
+
 * Refine the dragging by centering the hole on the flu-screen. When finished press `Save Image Shift`.
-* Repeat the procedure Clockwise until the 4 point.
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/9038027e-1a6a-4fdc-8872-16aeebb83b84)
+
+* Repeat the procedure Clockwise until the 4 point
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/5e987d56-be42-422a-8547-d84949852c09)
+
 After this procedure is necessary to test the matrix. To that end: 
 * move the stage to the northern border of the hole.  
 * Go to _5 1-line script_ menu and run _multipleshot _command
 All the shots should then point to the northern border of the holes. 
 
 If all multiple-hole matrix was calibrated, multiple shots per hole would be operative. Following the Beam diameter and hole size try to maximize the number of shots. 
+
+![image](https://github.com/fjchichon/ARM300_FS_SPA/assets/35064128/657fd0c6-2d9e-4f65-ab4d-189589f51e43)
+
 [Go to the top](#START)
